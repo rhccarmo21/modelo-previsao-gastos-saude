@@ -1,115 +1,51 @@
 # Public Health Expenditure Forecasting
 
-## Project overview
+**Previsão de despesas públicas em saúde**
 
-Forecasting Brazilian public health spending.
+Roberto Cunha · Data Science & Applied Research
 
-## Research or development question
+[English](#english) · [Português](#português) · [Portfolio / Portfólio](https://github.com/rhccarmo21)
+
+---
+
+## English
+
+> **Project status:** Documented scope · implementation and reproduction pending verification.
+
+### Research or development question
 
 How accurately can future expenditure be predicted from historical and socioeconomic variables?
 
-## Objectives and proposed methodology
+### Proposed analytical approach
 
 Compare chronological forecasting baselines with inflation-adjusted targets and leakage controls.
 
-## Data and evidence
+### Evidence and reproducibility
 
-Source versions, access conditions, variable definitions and provenance must be recorded before analytical claims are made.
+Before reporting findings, document the exact data sources, versions, definitions, access conditions and transformations. Confirm the actual repository contents, dependencies and execution commands against the selected revision; record validation results and limitations. This README does not certify implementation, execution or scientific results.
 
-## Repository structure
+### Authorship and reuse
 
-The local laboratory baseline reserves `data/`, `src/`, `notebooks/`, `scripts/`, `tests/`, `docs/` and `reports/`. Existing project-specific directories may coexist. Empty directories may not appear in Git.
-
-## Reproducibility and limitations
-
-Execution instructions, dependencies, data availability and validation results require confirmation against the selected code revision. No new results or verified execution are claimed by this documentation update.
-
-## Project status
-
-Documented project scope — implementation and reproducibility not independently verified in this editorial pass.
-
-## Licensing
-
-Consult the applicable repository license and third-party data terms; this README grants no additional rights.
+Documentation refined with AI assistance for Roberto Cunha's portfolio. Consult the applicable repository license and third-party terms; this document grants no additional rights. Earlier documentation is preserved in the Git history. Historical claims and commands have not been independently verified.
 
 ---
 
-## Historical project documentation
+## Português
 
-The following material reproduces the previously published README in its original language. It records historical project descriptions, methods, reported results and execution instructions, not a new validation. Where it conflicts with the current overview, the discrepancy remains open for project-level review. Historical claims, links, commands and dependencies have not been independently verified.
+> **Situação do projeto:** Escopo documentado · implementação e reprodução pendentes de verificação.
 
-# 🧠 Modelo de Previsão de Gastos com Saúde Pública  
-Desenvolvimento de modelos de **machine learning** para prever **gastos futuros em saúde pública** com base em dados históricos e variáveis socioeconômicas. Este projeto visa apoiar a alocação eficiente de recursos e o planejamento de políticas públicas.
+### Pergunta de pesquisa ou desenvolvimento
 
----
+Com que precisão despesas futuras podem ser previstas a partir de variáveis históricas e socioeconômicas?
 
-## 🎯 Objetivo  
-- 📊 Prever os gastos futuros com saúde em diferentes esferas (federal, estadual, municipal);  
-- 🧩 Avaliar os principais fatores que influenciam os custos públicos na área da saúde;  
-- 🗺️ Apoiar gestores públicos na **tomada de decisões baseadas em dados**.
+### Abordagem analítica proposta
 
----
+Comparar modelos cronológicos de referência com valores ajustados pela inflação e controles de vazamento de dados.
 
-## 🧰 Tecnologias e Ferramentas  
-- 🐍 Python (Scikit-learn, Pandas, NumPy, XGBoost, LightGBM)  
-- 📈 Jupyter Notebooks  
-- 📊 Matplotlib, Seaborn, Plotly  
-- 🤖 Modelagem Preditiva (regressão, ARIMA, LSTM – conforme experimentação)  
-- 🗃️ Git e GitHub  
-- 🏥 Dados do SIOPS, DATASUS, IBGE  
+### Evidências e reprodutibilidade
 
----
+Antes de apresentar resultados, documentar as fontes exatas, versões, definições, condições de acesso e transformações dos dados. Confirmar o conteúdo efetivo do repositório, as dependências e os comandos de execução na revisão selecionada; registrar resultados de validação e limitações. Este README não certifica implementação, execução ou resultados científicos.
 
-## 📁 Estrutura do Projeto modelo-previsao-gastos-saude/
+### Autoria e reutilização
 
-├── data/ # Dados brutos e processados
-
-├── notebooks/ # Jupyter Notebooks com análises e modelos
-
-├── src/ # Scripts de modelagem, métricas e pipelines
-
-├── preprocessing/ # Limpeza e transformação de dados
-
-├── outputs/ # Resultados, gráficos e previsões
-
-├── analise/ # Interpretação dos modelos e recomendações
-
-├── docs/ # Documentação técnica
-
-├── tests/ # Testes automatizados dos scripts
-
-├── README.md # Este arquivo
-
-├── requirements.txt # Dependências do projeto
-
-├── .gitignore # Arquivos ignorados pelo Git
-
-└── LICENSE # Licença do projeto
-
-
-
----
-
-## 📊 Fontes de Dados  
-- 💼 SIOPS – Sistema de Informações sobre Orçamentos Públicos em Saúde  
-- 🏥 DATASUS – Departamento de Informática do SUS  
-- 🌍 IBGE – Indicadores socioeconômicos  
-- 📄 Portal da Transparência  
-
----
-
-## 🔍 Possíveis Perguntas de Pesquisa  
-- 📉 É possível prever os gastos com saúde nos próximos 5 anos por município?  
-- 🧮 Quais variáveis mais impactam os gastos públicos com saúde?  
-- 📊 Como diferentes modelos de machine learning se comparam em termos de precisão?  
-- 💡 É viável construir alertas de subfinanciamento antecipado com base nos dados históricos?
-
----
-
-## 📌 Status do Projeto  
-🟢 Em desenvolvimento
-
----
-
-## 📄 Licença  
-Este projeto está licenciado sob os termos da **MIT License**.
+Documentação aperfeiçoada com assistência de IA para o portfólio de Roberto Cunha. Consultar a licença aplicável ao repositório e os termos de terceiros; este documento não concede direitos adicionais. A documentação anterior permanece no histórico do Git. Alegações e comandos históricos não foram verificados de forma independente.
